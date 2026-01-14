@@ -1,0 +1,38 @@
+package chapter15.treemap;
+
+import java.util.Map;
+import java.util.TreeMap;
+
+public class CA_TreeMapEmployeeMain_03 {
+
+	public static void main(String[] args) {
+
+		// TreeMap 객체(employeeMap) 사원번호를 입력하면 사원의 이름과 나이가 출력
+
+		TreeMap<Integer, CB_Employee> employeeMap = new TreeMap<>();
+
+		
+		
+		// 직원의 id를 키로, employeeMap에 Employee 객체 4명 추가
+
+		
+		// 입력
+		employeeMap.put(102, new CB_Employee("David", 20));
+		employeeMap.put(101, new CB_Employee("Bob", 92));
+		employeeMap.put(104, new CB_Employee("Alice", 85));
+		employeeMap.put(103, new CB_Employee("Charlie", 78));
+	
+
+		System.out.println("==id 순으로 정렬==");
+
+		for (Map.Entry<Integer, CB_Employee> entry : employeeMap.entrySet()) {
+			System.out.println("ID: " + entry.getKey() + " | " + entry.getValue());
+
+		}
+
+		// 특정 학생 조회
+		int employeeId = 103;
+		System.out.println("\n" + employeeId + "사원의 정보: " + employeeMap.get(employeeId));
+	}
+
+}
