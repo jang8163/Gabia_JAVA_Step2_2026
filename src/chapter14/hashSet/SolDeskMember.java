@@ -9,9 +9,9 @@ public class SolDeskMember {
 	
 
 	
-	public SolDeskMember() {
-		
-	}
+//	public SolDeskMember() {
+//		
+//	}
 	
 	
 	public SolDeskMember(int memberId, String memberName) {

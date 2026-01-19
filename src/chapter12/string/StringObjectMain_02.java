@@ -4,6 +4,7 @@ public class StringObjectMain_02 {
 
 	public static void main(String[] args) {
 		
+		
 		 StringObject v1 = new  StringObject();
 		 v1.setVlaue(v1);
 		 

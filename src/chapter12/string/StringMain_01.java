@@ -24,8 +24,17 @@ public class StringMain_01 {
 		System.out.println(System.identityHashCode(str1)); // 2061475679
 
 		//
+		System.out.println("--------");
 		str = str1.concat(str2);
+		System.out.println(System.identityHashCode(str)); // 2061475679
+
+		str = str;
+     	System.out.println(System.identityHashCode(str)); 
+     	
+		System.out.println("--------");
+		
 		System.out.println(System.identityHashCode(str1)); // 2061475679
+		System.out.println(System.identityHashCode(str)); // 2061475679
 		
 		System.out.println("str1 글자수: " + str1.length());
 		System.out.println("str2 글자수: " + str2.length());

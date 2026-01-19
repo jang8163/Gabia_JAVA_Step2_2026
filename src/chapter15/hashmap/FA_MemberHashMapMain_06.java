@@ -13,6 +13,7 @@ public class FA_MemberHashMapMain_06 {
 		FB_Member memberJung = new FB_Member(1004, "정하나");
 		memberHashMap.addMember(memberJung);
 
+		
 		memberHashMap.showAllMember();
 
 		memberHashMap.removeMember(1002);

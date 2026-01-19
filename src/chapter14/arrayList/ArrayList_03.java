@@ -8,7 +8,7 @@ public class ArrayList_03 {
 	public static void main(String[] args) {
 		
 		//CRUD
-		ArrayList<String> list = new ArrayList<String>(); //fixed lengh가 아님
+		ArrayList<String> list = new ArrayList<String>(); //fixed length가 아님
 		
 		list.add("지건우");
 		list.add("김태완");

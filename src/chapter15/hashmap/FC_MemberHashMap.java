@@ -20,7 +20,7 @@ public class FC_MemberHashMap {
         
     }
 
-
+	
 	// removeMember: hashMap.containskey(memberId)
 	public boolean removeMember(int memberId) {
         while(hashMap.containsKey(memberId)) {

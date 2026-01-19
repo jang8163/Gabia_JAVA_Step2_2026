@@ -37,7 +37,8 @@ public class StringEqulas_03 {
 		System.out.println(str == str3);  //상수풀
 		System.out.println(str.equals(str3));
 		
-		Integer i1 = new Integer(100);
+		Integer i1 = new Integer(100); //불필요한 객체 생성
+		//그니까 상수풀에 저장해서 재사용하면 되는데 굳이 불필요하게 객체 생성했다 이런 의미
 		Integer i2 = new Integer(100);
 		System.out.println(i1 == i2);  //false
 		System.out.println(i1.equals(i2)); //true

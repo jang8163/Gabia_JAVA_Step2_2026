@@ -23,9 +23,9 @@ public class DateMain_04 {
 		//그럼 오버로딩 하면 되지않나?
 		//format이건 결과값만 바꾸는거
 		
-		
-		//String a = String.format(strNow2, args)
-		//System.out.println(a);
+		//String임
+		String a = String.format(strNow2, args);
+		System.out.println(a);
 	
 	}
 
